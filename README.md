@@ -1,7 +1,7 @@
 Mathematical Engineering student at Universidad EAFIT, focused on Machine Learning, Deep Learning, and neural network architectures.
 
 ### About me
-- Mathematical Engineering student at Universidad EAFIT
+- Mathematical Engineering student at Universidad EAFIT, Medellín, Colombia.
 - Currently building a Machine Learning predictive model for the Colombian First Division football league (Liga BetPlay) engineered with 82+ features
 - Focused on Machine Learning, Deep Learning, and neural network development
 - Spanish native | English C1 | Italian A2
